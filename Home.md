@@ -1,3 +1,5 @@
+# Push Notifications Process
+
 Notifications for ÉTSMobile are handled through a mix of the following services:
 
 - [MonÉTS](https://portail.etsmtl.ca)
